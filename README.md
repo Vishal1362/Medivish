@@ -1,2 +1,0 @@
-# Medivish
-medicine Reminder
